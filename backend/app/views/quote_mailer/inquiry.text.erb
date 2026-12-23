@@ -1,0 +1,14 @@
+A project inquiry was received from the NDI website.
+
+Full name: <%= @inquiry.full_name %>
+Company: <%= @inquiry.company_name.presence || "Not provided" %>
+Email: <%= @inquiry.email %>
+Phone: <%= @inquiry.phone %>
+Preferred contact method: <%= @inquiry.preferred_contact_method %>
+Service: <%= @inquiry.service %>
+Project type: <%= @inquiry.project_type %>
+Budget: <%= @inquiry.budget.presence || "Not provided" %>
+Timeline: <%= @inquiry.timeline.presence || "Not provided" %>
+
+Project description:
+<%= @inquiry.description %>

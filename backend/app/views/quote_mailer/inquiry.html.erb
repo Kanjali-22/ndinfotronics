@@ -1,0 +1,14 @@
+<p>A project inquiry was received from the NDI website.</p>
+<p>
+  <strong>Full name:</strong> <%= @inquiry.full_name %><br>
+  <strong>Company:</strong> <%= @inquiry.company_name.presence || "Not provided" %><br>
+  <strong>Email:</strong> <%= @inquiry.email %><br>
+  <strong>Phone:</strong> <%= @inquiry.phone %><br>
+  <strong>Preferred contact method:</strong> <%= @inquiry.preferred_contact_method %><br>
+  <strong>Service:</strong> <%= @inquiry.service %><br>
+  <strong>Project type:</strong> <%= @inquiry.project_type %><br>
+  <strong>Budget:</strong> <%= @inquiry.budget.presence || "Not provided" %><br>
+  <strong>Timeline:</strong> <%= @inquiry.timeline.presence || "Not provided" %>
+</p>
+<p><strong>Project description:</strong></p>
+<p><%= simple_format(@inquiry.description) %></p>

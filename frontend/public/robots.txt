@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /careers
+Disallow: /services/software-development
+Disallow: /services/ecommerce-development
+Disallow: /services/mobile-app-development
+Disallow: /services/wordpress-development
+Disallow: /services/ai-automation
+Disallow: /services/digital-marketing
+Disallow: /services/ui-ux-design
+
+Sitemap: /sitemap.xml
